@@ -1,0 +1,130 @@
+:root {
+  color-scheme: dark;
+  font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #0c0c0c;
+  color: #f6f6f2;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at top left, rgba(156, 255, 88, 0.09), transparent 34rem),
+    #0c0c0c;
+}
+
+main {
+  width: min(100% - 28px, 760px);
+  margin: 0 auto;
+  padding: 54px 0 48px;
+}
+
+header {
+  margin-bottom: 34px;
+}
+
+.eyebrow {
+  margin: 0 0 10px;
+  color: #a7ff69;
+  font-size: 0.78rem;
+  font-weight: 750;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+h1 {
+  max-width: 650px;
+  margin: 0;
+  font-size: clamp(2.15rem, 8vw, 4.6rem);
+  line-height: 0.98;
+  letter-spacing: -0.055em;
+}
+
+.intro {
+  max-width: 570px;
+  margin: 20px 0 0;
+  color: #aaa;
+  font-size: 1rem;
+  line-height: 1.55;
+}
+
+#exercise-list {
+  display: grid;
+  gap: 22px;
+}
+
+.exercise {
+  overflow: hidden;
+  border: 1px solid #282828;
+  border-radius: 20px;
+  background: #151515;
+  box-shadow: 0 18px 55px rgba(0, 0, 0, 0.23);
+}
+
+.exercise-heading {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  padding: 17px 18px 15px;
+}
+
+.number {
+  color: #a7ff69;
+  font-size: 0.75rem;
+  font-weight: 800;
+}
+
+h2 {
+  margin: 0;
+  font-size: clamp(1.08rem, 4vw, 1.42rem);
+  letter-spacing: -0.025em;
+}
+
+.video-shell {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: #050505;
+}
+
+.video-shell iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.placeholder {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: #777;
+  font-size: 0.82rem;
+  letter-spacing: 0.04em;
+}
+
+footer {
+  margin-top: 34px;
+  color: #777;
+  font-size: 0.78rem;
+  line-height: 1.5;
+}
+
+a {
+  color: #b8b8b8;
+}
+
+@media (min-width: 700px) {
+  main {
+    padding-top: 76px;
+  }
+
+  .exercise-heading {
+    padding: 20px 22px 18px;
+  }
+}
